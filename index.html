@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>/* If opened as ".../folder" (no trailing slash), relative paths break: add the slash. */(function(l){if(/^https?:$/.test(l.protocol)&&!/\/$|\.[a-z0-9]+$/i.test(l.pathname))l.replace(l.pathname+"/"+l.search+l.hash)})(location)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PHYCON-27 · National Physics Conference</title>
+  <meta name="description" content="PHYCON-27, The National Physics Conference, hosted by the Department of Physics, IIT Ropar, Punjab.">
+  <meta name="theme-color" content="#0f1d36">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%238b1538'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.4'%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(120 12 12)'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='1.8' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("phycon-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-photo" style="background-image:url('assets/img/hero-campus.jpg')"></div>
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div>
+        <div class="pill anim"><b>2027</b> The National Physics Conference</div>
+        <h1 class="anim" style="--d:.1s">PHYCON<span class="year">-27</span></h1>
+        <p class="tagline anim" style="--d:.2s">Two days of plenary lectures, contributed talks and posters celebrating theoretical and experimental physics — hosted at IIT Ropar, Punjab.</p>
+        <div class="hero-meta anim" style="--d:.3s">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-cfg="dateText"></span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-6.5-8-12a8 8 0 0 1 16 0c0 5.5-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg><span data-cfg="venue"></span></span>
+        </div>
+        <div class="btn-row anim" style="--d:.4s">
+          <a class="btn btn-primary" href="abstracts.html">Submit an abstract <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-light" href="registration.html">Registration details</a>
+        </div>
+      </div>
+      <aside class="countdown-card anim" style="--d:.5s" aria-label="Countdown to PHYCON-27">
+        <h3>Countdown to PHYCON-27</h3>
+        <div class="countdown" id="countdown" aria-live="off">
+          <div class="cd-unit"><span class="cd-num" data-cd="d">–</span><span class="cd-label">Days</span></div>
+          <div class="cd-unit"><span class="cd-num" data-cd="h">–</span><span class="cd-label">Hours</span></div>
+          <div class="cd-unit"><span class="cd-num" data-cd="m">–</span><span class="cd-label">Mins</span></div>
+          <div class="cd-unit"><span class="cd-num" data-cd="s">–</span><span class="cd-label">Secs</span></div>
+        </div>
+        <p class="cd-note" id="cd-note"></p>
+      </aside>
+    </div>
+    <span class="scroll-cue" aria-hidden="true"></span>
+  </section>
+
+  <!-- STATS -->
+  <div class="container"><div class="stats" data-render="stats"></div></div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="reveal prose">
+        <span class="eyebrow">About the conference</span>
+        <h2>Where young researchers meet the <span class="grad-text">frontiers of physics</span></h2>
+        <p class="lead">Welcome to <span class="hl">PHYCON-27, The National Physics Conference!</span> This significant event is being hosted at IIT Ropar, Punjab, to celebrate and advance both theoretical and experimental research in physics.</p>
+        <p>As the foundation of our understanding of the universe, physics drives innovation and shapes discoveries that impact both scientific progress and everyday life.</p>
+        <p>Held annually, <span class="hl">PHYCON</span> provides a platform for researchers, academicians, and students to engage in meaningful discussions, share their latest work, and explore new ideas in physics.</p>
+        <p class="focus">The conference highlights the latest findings in the area of light-matter interactions, quantum information technology, condensed matter physics, material science, nuclear &amp; particle physics, and gravity &amp; strings.</p>
+        <p>The conference aims to inspire young researchers, especially PhD students, to pursue high-quality research with creativity and excellence in India. It also offers a great opportunity to connect with some of the country&rsquo;s leading physicists and industry experts through <strong>plenary talks</strong>, while providing a respected platform for participants to present their research through <strong>talks and poster sessions</strong>. By fostering knowledge-sharing and collaboration, we hope to pave the way for future scientific breakthroughs in India.</p>
+        <ul class="checklist">
+          <li>Plenary lectures by leading physicists from India and abroad</li>
+          <li>Oral and poster presentations by PhD students and early-career researchers</li>
+          <li>Selected papers considered for proceedings with Springer Nature</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="schedule.html">View programme</a>
+          <a class="btn btn-ghost" href="abstracts.html">Call for abstracts</a>
+        </div>
+      </div>
+      <aside class="poster-card reveal" style="--d:.15s" aria-label="Conference poster">
+        <a class="poster-img" data-link="poster" title="Open the full-size poster">
+          <img src="assets/img/poster.png" alt="PHYCON conference poster" width="1414" height="2000" loading="lazy">
+        </a>
+        <p class="poster-cap">Conference poster</p>
+        <a class="btn btn-primary" data-link="poster" data-download data-closed="Poster coming soon"><span>Download poster</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg></a>
+      </aside>
+    </div>
+    <div class="container">
+      <p class="closing-line reveal">Join us at <b>PHYCON-27</b> as we come together to celebrate the spirit of physics and its endless possibilities!</p>
+    </div>
+  </section>
+
+  <!-- THEMES -->
+  <section class="section alt" id="themes">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Research themes</span>
+        <h2>Four frontiers, one conference</h2>
+        <p class="lead">Abstracts for talks and posters are invited in the following areas.</p>
+      </div>
+      <div class="grid grid-4" data-render="themes"></div>
+    </div>
+  </section>
+
+  <!-- DATES -->
+  <section class="section" id="dates">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Important dates</span>
+        <h2>Mark your calendar</h2>
+        <p class="lead">Deadlines for PHYCON-27 will be announced here — check back soon.</p>
+      </div>
+      <ol data-render="deadlines"></ol>
+    </div>
+  </section>
+
+  <!-- SPEAKERS PREVIEW -->
+  <section class="section alt" id="speakers">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Plenary speakers</span>
+        <h2>Learn from eminent physicists</h2>
+        <p class="lead">Our line-up of plenary speakers will be announced shortly.</p>
+      </div>
+      <div class="grid grid-3" data-render="speakers" data-limit="3"></div>
+      <div class="btn-row reveal" style="justify-content:center;margin-top:36px"><a class="btn btn-ghost" href="speakers.html">All speakers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="campus">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The campus</span>
+        <h2>Discover IIT Ropar</h2>
+        <p class="lead">Set on the banks of the Sutlej at the foothills of the Shivaliks. Click any photo to explore.</p>
+      </div>
+      <div class="reveal" data-render="gallery"></div>
+    </div>
+  </section>
+
+  <!-- DEPARTMENT + CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="container split" style="align-items:start">
+      <div class="reveal prose">
+        <span class="eyebrow">The host</span>
+        <h2>About the Department of Physics, IIT Ropar</h2>
+        <p class="lead">Established in 2009, the <strong>Department of Physics</strong> at IIT Ropar is dedicated to excellence in teaching and research, shaping the future of science and technology.</p>
+        <p>The department plays a key role in supporting the institute&rsquo;s undergraduate program while also offering <strong>MSc and PhD programs</strong> in physics. Through research-driven learning, we prepare young scientists to excel in their fields, advance scientific progress, and actively contribute to society by sharing and applying their knowledge.</p>
+        <p>Our research focuses on four key areas:</p>
+        <ul class="dept-areas">
+          <li>Light-Matter Interactions &amp; Quantum Information Technology</li>
+          <li>Condensed Matter Physics &amp; Material Science</li>
+          <li>Nuclear &amp; Particle Physics</li>
+          <li>Gravity &amp; Strings</li>
+        </ul>
+        <p>Through these fields, we aim to expand scientific knowledge and contribute to discoveries that help us better understand the physical world and its future possibilities.</p>
+        <a class="btn btn-ghost" data-link="department"><span>Visit the department</span></a>
+      </div>
+      <div class="card reveal" style="--d:.1s">
+        <h3>Get in touch</h3>
+        <p class="muted">For any queries regarding PHYCON-27 &mdash; abstracts, registration or travel &mdash; please feel free to reach out to us.</p>
+        <div data-render="phones"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0;margin-top:clamp(64px,9vw,110px)">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>Be part of PHYCON-27</h2>
+          <p>Share your research with the national physics community.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="abstracts.html">Call for abstracts</a>
+          <a class="btn btn-light" href="info.html">Plan your visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/hero.js"></script>
+</body>
+</html>

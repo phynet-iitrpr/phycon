@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>/* If opened as ".../folder" (no trailing slash), relative paths break: add the slash. */(function(l){if(/^https?:$/.test(l.protocol)&&!/\/$|\.[a-z0-9]+$/i.test(l.pathname))l.replace(l.pathname+"/"+l.search+l.hash)})(location)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration · PHYCON-27</title>
+  <meta name="description" content="Registration fees and accommodation for PHYCON-27.">
+  <meta name="theme-color" content="#0f1d36">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%238b1538'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.4'%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(120 12 12)'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='1.8' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("phycon-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<main id="main">
+  <section class="page-hero">
+    <div class="hero-photo" style="background-image:url('assets/img/water.jpg')"></div>
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Registration</div>
+      <h1><span class="grad-text">Registration</span></h1>
+      <p>Fees, inclusions and accommodation for PHYCON-27 participants.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Registration fee</span>
+        <h2>Choose your category</h2>
+        <p class="lead">Fees for 2027 will be announced along with the opening of registration.</p>
+      </div>
+      <div class="grid grid-3" data-render="fees"></div>
+      <div class="btn-row reveal" style="justify-content:center;margin-top:40px">
+        <a class="btn btn-primary" data-link="registrationForm" data-closed="Registration opens soon"><span>Register now</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container grid grid-2">
+      <div class="card reveal">
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Accommodation</h3>
+        <p class="muted">Students are accommodated on a shared basis in campus hostels, allocated first-come, first-served. Postdoctoral researchers and research associates may request hostel accommodation. Faculty members can request guest-house accommodation.</p>
+      </div>
+      <div class="card reveal" style="--d:.1s">
+        <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Key dates</h3>
+        <ul class="info-list">
+          <li><span>Registration closes</span><span data-cfg="deadlines.2.date"></span></li>
+          <li><span>Accommodation requests close</span><span data-cfg="deadlines.3.date"></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container"><div class="notice reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>For registration queries write to <a data-mailto href="#"></a>.</p></div></div>
+  </section>
+
+</main>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

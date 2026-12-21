@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>/* If opened as ".../folder" (no trailing slash), relative paths break: add the slash. */(function(l){if(/^https?:$/.test(l.protocol)&&!/\/$|\.[a-z0-9]+$/i.test(l.pathname))l.replace(l.pathname+"/"+l.search+l.hash)})(location)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organising Committee · PHYCON-27</title>
+  <meta name="description" content="Organising committee of PHYCON-27, Department of Physics, IIT Ropar.">
+  <meta name="theme-color" content="#0f1d36">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%238b1538'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.4'%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(120 12 12)'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='1.8' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("phycon-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<main id="main">
+  <section class="page-hero">
+    <div class="hero-photo" style="background-image:url('assets/img/dna.jpg')"></div>
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Committee</div>
+      <h1>Organising <span class="grad-text">Committee</span></h1>
+      <p>PHYCON-27 is organised by the Department of Physics, IIT Ropar, with the Aayam Physics Research Club.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="card patron reveal" data-render="patron"></div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Faculty organisers</span>
+        <h2>Organising members</h2>
+        <p class="lead">Roles for PHYCON-27 will be updated as the committee is finalised.</p>
+      </div>
+      <div class="grid grid-3" data-render="committee"></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Student team</span>
+        <h2 data-cfg="committee.studentClub"></h2>
+      </div>
+      <div class="chips reveal" data-render="students"></div>
+      <p class="muted reveal" style="margin-top:28px">With the support of all faculty members, staff and students of the Department of Physics, IIT Ropar.</p>
+    </div>
+  </section>
+
+</main>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
