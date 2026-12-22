@@ -27,7 +27,7 @@ window.PHYCON = {
     abstractForm: null,       // TODO Google Form URL
     feedbackForm: null,       // TODO Google Form URL (after the conference)
     abstractTemplate: "assets/docs/abstract-template.doc", // TODO replace with 2027 template
-    poster: "assets/img/poster.png", // PHYCON-27 poster (source: Poster27/poster.html)
+    poster: "assets/img/poster-27.jpg", // PHYCON-27 poster (source: Poster27/poster-classic-v2.html)
     schedulePdf: null,        // TODO
     mapShare: "https://maps.app.goo.gl/mXnUQvEdcf2x9Ado9",
     mapEmbed: "https://www.google.com/maps?q=IIT+Ropar+Rupnagar+Punjab&output=embed",
@@ -101,6 +101,10 @@ window.PHYCON = {
     studentClub: "Aayam Physics Research Club, IIT Ropar",
     students: []                                   // TODO list student volunteers
   },
+
+  // false = the Schedule page shows "To be announced" instead of the timetable below.
+  // Set to true once the timetable below is final.
+  schedulePublished: false,
 
   // Schedule skeleton (based on the PHYCON-25 format)
   // kind: "plenary" | "oral" | "poster" | "break" | "event"

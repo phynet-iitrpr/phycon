@@ -236,6 +236,13 @@
   };
 
   R.schedule = function (el) {
+    if (!C.schedulePublished) {
+      el.className = "empty-state reveal";
+      el.innerHTML = '<span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>' +
+        "<h3>Schedule to be announced</h3><p class=\"muted\">The detailed programme with speakers and session timings will be published closer to the conference. " +
+        esc(C.name) + " takes place on " + esc(C.dateText) + " at the " + esc(C.venue) + ".</p>";
+      return;
+    }
     var tabs = '<div class="tabs" role="tablist" aria-label="Conference days">' + C.schedule.map(function (d, i) {
       return '<button class="tab" role="tab" id="tab-' + i + '" aria-controls="panel-' + i + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? 0 : -1) + '">' + esc(d.day) + "<small>" + esc(d.date) + "</small></button>";
     }).join("") + "</div>";
