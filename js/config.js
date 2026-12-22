@@ -12,11 +12,11 @@ window.PHYCON = {
   year: 2027,
 
   // Displayed date text, e.g. "18–19 March, 2027"
-  dateText: "March 2027 (dates TBA)",            // TODO
+  dateText: "19–20 March, 2027",
   // Countdown target (ISO 8601, IST). Set dateConfirmed: true once fixed.
-  startDate: "2027-03-19T09:00:00+05:30",         // TODO tentative
-  endDate: "2027-03-20T19:00:00+05:30",           // TODO tentative
-  dateConfirmed: false,
+  startDate: "2027-03-19T09:00:00+05:30",
+  endDate: "2027-03-20T19:00:00+05:30",
+  dateConfirmed: true,
 
   venue: "Department of Physics, IIT Ropar",
   venueLong: "Indian Institute of Technology Ropar, Rupnagar, Punjab 140001",
@@ -105,7 +105,7 @@ window.PHYCON = {
   // Schedule skeleton (based on the PHYCON-25 format)
   // kind: "plenary" | "oral" | "poster" | "break" | "event"
   schedule: [
-    { day: "Day 1", date: "TBA", sessions: [
+    { day: "Day 1", date: "19 March 2027", sessions: [
       { title: "Session 1 · Inauguration", slots: [
         { time: "08:30 – 09:20", title: "Registration", kind: "break" },
         { time: "09:20 – 10:00", title: "Lamp lighting, welcome & addresses", detail: "Introduction to PHYCON-27 · HoD's address · Director's address", kind: "event" },
@@ -127,7 +127,7 @@ window.PHYCON = {
         { time: "19:30 onwards", title: "Gala dinner", kind: "break" }
       ]}
     ]},
-    { day: "Day 2", date: "TBA", sessions: [
+    { day: "Day 2", date: "20 March 2027", sessions: [
       { title: "Session 1 · Plenary", slots: [
         { time: "09:30 – 10:20", title: "Plenary Talk 3", detail: "Speaker to be announced", kind: "plenary" },
         { time: "10:20 – 11:10", title: "Plenary Talk 4", detail: "Speaker to be announced", kind: "plenary" },
