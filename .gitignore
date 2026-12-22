@@ -1,0 +1,5 @@
+# Original full-resolution PHYCON-26 photos stay on this computer only;
+# the site uses the web-sized copies in assets/img/phycon26/web/.
+/assets/img/phycon26/*
+!/assets/img/phycon26/web/
+/assets/img/phycon26/web/meta.json

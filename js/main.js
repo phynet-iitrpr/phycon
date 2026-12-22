@@ -271,6 +271,23 @@
       el.innerHTML = '<span class="icon-chip">' + ICON.camera + "</span><h3>" + esc(el.getAttribute("data-empty-title") || "Photos coming soon") + '</h3><p class="muted">' + esc(el.getAttribute("data-empty") || "") + "</p>";
       return;
     }
+    // Sectioned gallery: [{ title, text, featured, photos: [{ src, full, w, h, caption }] }]
+    if (items[0].photos) {
+      var flat = [];
+      el.className = "gallery-groups";
+      el.innerHTML = items.map(function (grp) {
+        return '<section class="g-group"><div class="g-head"><h3>' + esc(grp.title) + '</h3><span class="g-count">' + grp.photos.length + (grp.photos.length === 1 ? " photo" : " photos") + "</span></div>" +
+          (grp.text ? '<p class="muted">' + esc(grp.text) + "</p>" : "") +
+          '<div class="masonry' + (grp.featured ? " featured" : "") + '">' +
+          grp.photos.map(function (g) {
+            var i = flat.push(g) - 1;
+            return '<button type="button" data-index="' + i + '" data-caption="' + esc(g.caption) + '" aria-label="Open photo: ' + esc(g.caption) + '"><img src="' + esc(g.src) + '" alt="' + esc(g.caption) + '"' +
+              (g.w && g.h ? ' width="' + g.w + '" height="' + g.h + '"' : "") + ' loading="lazy" decoding="async"></button>';
+          }).join("") + "</div></section>";
+      }).join("");
+      setupLightbox(el, flat);
+      return;
+    }
     el.className = "gallery";
     el.innerHTML = items.map(function (g, i) {
       return '<button type="button" data-index="' + i + '" data-caption="' + esc(g.caption) + '" aria-label="Open photo: ' + esc(g.caption) + '"><img src="' + esc(g.src) + '" alt="' + esc(g.caption) + '" loading="lazy"></button>';
@@ -288,7 +305,7 @@
       '</button><button class="lb-btn lb-next" aria-label="Next photo">' + ICON.right + "</button><figure><img alt=\"\"><figcaption></figcaption></figure>";
     document.body.appendChild(lb);
     var img = $("img", lb), cap = $("figcaption", lb), idx = 0, opener = null;
-    function show(i) { idx = (i + items.length) % items.length; img.src = items[idx].src; img.alt = items[idx].caption; cap.textContent = items[idx].caption + "  ·  " + (idx + 1) + " / " + items.length; }
+    function show(i) { idx = (i + items.length) % items.length; img.src = items[idx].full || items[idx].src; img.alt = items[idx].caption; cap.textContent = items[idx].caption + "  ·  " + (idx + 1) + " / " + items.length; }
     function open(i, btn) { opener = btn; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; $(".lb-close", lb).focus(); }
     function close() { lb.classList.remove("open"); document.body.style.overflow = ""; if (opener) opener.focus(); }
     gal.addEventListener("click", function (e) { var b = e.target.closest("button[data-index]"); if (b) open(+b.getAttribute("data-index"), b); });

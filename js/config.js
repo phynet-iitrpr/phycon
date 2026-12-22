@@ -149,12 +149,48 @@ window.PHYCON = {
     ]}
   ],
 
-  // Glimpses of PHYCON-26 (shown on phycon26.html).
-  // Put photos in assets/img/phycon26/ and list them here, e.g.
-  //   { src: "assets/img/phycon26/inauguration.jpg", caption: "Inauguration ceremony" },
-  // While this list is empty the page shows "Photos coming soon".
-  // The first photo is shown large, so make it your best one.
+  // Glimpses of PHYCON-26 (shown on phycon26.html), in sections.
+  // Originals stay in assets/img/phycon26/ (not uploaded); the site uses the
+  // web-sized copies in assets/img/phycon26/web/thumb (grid) and /full (viewer).
+  // featured: true shows that section's photos larger (2 per row).
   glimpses26: [
+    { title: "The PHYCON-26 family", text: "Participants, speakers and organisers together on the final day.", featured: true, photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc9922.jpg", full: "assets/img/phycon26/web/full/dsc9922.jpg", w: 800, h: 533, caption: "Group photo of PHYCON-26 participants" },
+      { src: "assets/img/phycon26/web/thumb/dsc9927.jpg", full: "assets/img/phycon26/web/full/dsc9927.jpg", w: 800, h: 533, caption: "The PHYCON-26 family, all smiles" }
+    ]},
+    { title: "Inauguration", text: "Day 1 opened with the traditional lamp lighting and welcome addresses.", photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc0113.jpg", full: "assets/img/phycon26/web/full/dsc0113.jpg", w: 800, h: 533, caption: "Lamp lighting at the inauguration" },
+      { src: "assets/img/phycon26/web/thumb/dsc0133.jpg", full: "assets/img/phycon26/web/full/dsc0133.jpg", w: 800, h: 533, caption: "Felicitation of a guest" },
+      { src: "assets/img/phycon26/web/thumb/dsc0229.jpg", full: "assets/img/phycon26/web/full/dsc0229.jpg", w: 800, h: 533, caption: "Opening address" }
+    ]},
+    { title: "Lectures & discussions", text: "Plenary lectures and contributed talks, with lively questions from the audience.", photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc0355.jpg", full: "assets/img/phycon26/web/full/dsc0355.jpg", w: 800, h: 533, caption: "A talk in the lecture hall" },
+      { src: "assets/img/phycon26/web/thumb/dsc0453.jpg", full: "assets/img/phycon26/web/full/dsc0453.jpg", w: 533, h: 800, caption: "Speaker at the podium" },
+      { src: "assets/img/phycon26/web/thumb/tnd0030.jpg", full: "assets/img/phycon26/web/full/tnd0030.jpg", w: 800, h: 533, caption: "Engaging the audience" },
+      { src: "assets/img/phycon26/web/thumb/dsc09435.jpg", full: "assets/img/phycon26/web/full/dsc09435.jpg", w: 533, h: 800, caption: "A chalkboard talk" },
+      { src: "assets/img/phycon26/web/thumb/dsc0388.jpg", full: "assets/img/phycon26/web/full/dsc0388.jpg", w: 800, h: 533, caption: "Audience during a session" },
+      { src: "assets/img/phycon26/web/thumb/dsc0630.jpg", full: "assets/img/phycon26/web/full/dsc0630.jpg", w: 800, h: 533, caption: "A full lecture hall" },
+      { src: "assets/img/phycon26/web/thumb/dsc09413.jpg", full: "assets/img/phycon26/web/full/dsc09413.jpg", w: 800, h: 533, caption: "Questions from the floor" }
+    ]},
+    { title: "Poster session", text: "Researchers presenting their work and discussing ideas one-on-one.", photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc09477.jpg", full: "assets/img/phycon26/web/full/dsc09477.jpg", w: 800, h: 533, caption: "Discussion at a poster" },
+      { src: "assets/img/phycon26/web/thumb/dsc09488.jpg", full: "assets/img/phycon26/web/full/dsc09488.jpg", w: 800, h: 533, caption: "Explaining a poster" },
+      { src: "assets/img/phycon26/web/thumb/dsc09503.jpg", full: "assets/img/phycon26/web/full/dsc09503.jpg", w: 800, h: 533, caption: "Busy poster session" }
+    ]},
+    { title: "Between sessions", text: "Conversations over tea and photos with the PHYCON-26 banner.", photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc0611.jpg", full: "assets/img/phycon26/web/full/dsc0611.jpg", w: 800, h: 533, caption: "Discussions over tea" },
+      { src: "assets/img/phycon26/web/thumb/dsc0532.jpg", full: "assets/img/phycon26/web/full/dsc0532.jpg", w: 800, h: 533, caption: "In front of the PHYCON-26 banner" },
+      { src: "assets/img/phycon26/web/thumb/dsc09527.jpg", full: "assets/img/phycon26/web/full/dsc09527.jpg", w: 800, h: 533, caption: "Team photo with the PHYCON-26 banner" }
+    ]},
+    { title: "Cultural evening", text: "Music, dance and performances to close Day 2.", photos: [
+      { src: "assets/img/phycon26/web/thumb/dsc0872.jpg", full: "assets/img/phycon26/web/full/dsc0872.jpg", w: 533, h: 800, caption: "Acoustic performance" },
+      { src: "assets/img/phycon26/web/thumb/dsc0907.jpg", full: "assets/img/phycon26/web/full/dsc0907.jpg", w: 800, h: 533, caption: "Live music on stage" },
+      { src: "assets/img/phycon26/web/thumb/dsc0914.jpg", full: "assets/img/phycon26/web/full/dsc0914.jpg", w: 800, h: 533, caption: "Performance at the cultural evening" },
+      { src: "assets/img/phycon26/web/thumb/dsc0935.jpg", full: "assets/img/phycon26/web/full/dsc0935.jpg", w: 800, h: 533, caption: "Classical dance" },
+      { src: "assets/img/phycon26/web/thumb/dsc0991.jpg", full: "assets/img/phycon26/web/full/dsc0991.jpg", w: 800, h: 533, caption: "Kathak performance" },
+      { src: "assets/img/phycon26/web/thumb/dsc1013.jpg", full: "assets/img/phycon26/web/full/dsc1013.jpg", w: 800, h: 533, caption: "Dance performance" },
+      { src: "assets/img/phycon26/web/thumb/dsc1029.jpg", full: "assets/img/phycon26/web/full/dsc1029.jpg", w: 800, h: 533, caption: "Duet dance" }
+    ]}
   ],
 
   gallery: [
