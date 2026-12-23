@@ -109,10 +109,15 @@ p { margin: 0 0 1em; }
   transition: background-color .3s, box-shadow .3s, padding .3s;
   padding: 18px 0;
 }
-.site-header.scrolled, .site-header.solid {
+.site-header.scrolled, .site-header.solid { padding: 10px 0; }
+/* The frosted bar is drawn on a pseudo-element: a backdrop-filter on the header itself
+   would trap the fixed mobile menu and its backdrop inside the header strip. */
+.site-header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .3s;
   background: var(--nav-bg); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
-  box-shadow: 0 1px 0 var(--border); padding: 10px 0;
+  box-shadow: 0 1px 0 var(--border);
 }
+.site-header.scrolled::before, .site-header.solid::before { opacity: 1; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; white-space: nowrap; color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; }
 .brand:hover { text-decoration: none; }
@@ -139,7 +144,7 @@ p { margin: 0 0 1em; }
 @media (max-width: 1200px) {
   .menu-toggle { display: grid; }
   .nav-links {
-    position: fixed; top: 0; right: 0; height: 100dvh; width: min(320px, 86vw);
+    position: fixed; top: 0; right: 0; z-index: 1; height: 100vh; height: 100dvh; width: min(320px, 86vw); overflow-y: auto; overscroll-behavior: contain;
     flex-direction: column; align-items: stretch; gap: 4px; padding: 88px 20px 24px;
     background: var(--surface); box-shadow: var(--shadow-lg);
     transform: translateX(105%); transition: transform .35s cubic-bezier(.2,.8,.2,1);
@@ -149,7 +154,7 @@ p { margin: 0 0 1em; }
   .nav-links a:hover, .site-header .nav-links a:hover { background: var(--bg-alt); color: var(--text); }
   .nav-links a.active, .site-header .nav-links a.active { background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); }
   .nav-actions { position: relative; z-index: 2; }
-  .nav-backdrop { position: fixed; inset: 0; background: rgba(5,4,15,.5); opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .nav-backdrop { position: fixed; inset: 0; z-index: 0; background: rgba(5,4,15,.5); opacity: 0; pointer-events: none; transition: opacity .3s; }
   .nav-backdrop.open { opacity: 1; pointer-events: auto; }
 }
 
