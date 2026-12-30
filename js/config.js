@@ -24,7 +24,7 @@ window.PHYCON = {
 
   links: {
     registrationForm: null,   // TODO Google Form URL
-    abstractForm: null,       // TODO Google Form URL
+    abstractForm: "https://forms.gle/DVoM2MgyfNMiEMTS7",
     feedbackForm: null,       // TODO Google Form URL (after the conference)
     abstractTemplate: "assets/docs/abstract-template.doc", // TODO replace with 2027 template
     poster: "assets/img/poster-27.jpg", // PHYCON-27 poster (source: Poster27/poster-classic-v2.html)
